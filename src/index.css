@@ -1,0 +1,221 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Outfit;
+}
+
+.sidebar {
+  height: 1200px;
+}
+
+p1 {
+  background: -webkit-linear-gradient(16deg, #ffc15e, #fe938c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: cursive;
+}
+
+.para {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.boxes img {
+  width: 35px;
+  padding: 5px;
+  position: absolute;
+  background-color: white;
+  border-radius: 20px;
+  bottom: 10px;
+  right: 10px;
+}
+
+.resultBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50%;
+  overflow: auto;
+  margin-top: 30px;
+}
+
+.result {
+  height: 400px;
+  margin-right: 100px;
+
+}
+
+.line {
+  line-height: 2;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.loader {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.loader hr {
+  border-radius: 4px;
+  border: none;
+  background: linear-gradient(to right,#9ed7ff,#ffffff,#9ed7ff);
+  background-size: 800px 50px;
+  height: 20px;
+  animation: loader 3s infinite linear;
+}
+
+@keyframes loader {
+  0% {
+    background-position: -800px 0px;
+  }
+  100% {
+    background-position: 800px 0px;
+  }
+}
+
+
+
+
+
+
+
+
+@media (max-width:1025px) {
+  .box {
+    width: 100%;
+    gap: 10px;
+  }
+  .sidebar {
+    height: auto;
+    min-height: 1238px;
+  }
+  .sbox {
+    width: 650px;
+    margin-top: 100px;
+  }
+  .swidth {
+    width: 518px;
+  }
+  .sicon {
+    width: 90px;
+    gap: 1;
+  }
+  .plus {
+    margin: 7px;
+  }
+  .shight {
+    height: auto;
+  }
+  .width {
+    width: 100%;
+  }
+  .rightMargin {
+    margin-right: 0;
+    margin-top: 50px;
+  }
+  .result {
+  height: 400px;
+  width: 90%;
+  margin-right: 0;
+  }
+  .gemini {
+  overflow: hidden;
+  }
+}
+
+@media (max-width:600px) {
+  p1 {
+    font-size: 30px;
+    margin-left: 5px;
+  }
+  .para {
+    font-size: 22px;
+    margin-left: 5px;
+  }
+  .box {
+    display: block;
+    width: 100%;
+  }
+  .boxes {
+    width: 80%;
+    height: auto;
+    padding: 10px;
+    margin-top: 15px;
+  }
+  .sidebar {
+    height: auto;
+    min-height: 1024px;
+  }
+  .boxes img {
+    display: none;
+  }
+  .sbox {
+    display: flex;
+    width: 290px;
+    padding-right: 55px;
+    margin-top: 0px;
+    justify-content: center;
+    align-items: center;
+  }
+  .swidth {
+    width: 180px;
+    font-size: 16px;
+  }
+  .sicon {
+    width: 30px;
+    gap: 1;
+    margin: 1px;
+    padding-right: 10px;
+  }
+  .shight {
+    height: auto;
+  }
+  .width {
+    width: 100%;
+    position: fixed;
+  }
+  .rightMargin {
+    margin-right: 0;
+    width: 82%;
+    justify-content: center;
+    margin-top: 50px;
+  }
+  .result {
+  height: 400px;
+  width: 90%;
+  padding-right: 59px;
+}
+.gemini {
+  overflow: hidden;
+  }
+}
+
+@media (max-width:430px) {
+  .sidebar {
+    padding-right: 1px;
+    min-height: 960px;
+  }
+  .plus {
+    margin: 7px;
+  }
+  .width {
+    width: 100%;
+  }
+  .rightMargin {
+    margin-right: 0;
+    margin-top: 50px;
+  }
+  .result {
+  height: 400px;
+  width: 90%;
+  margin-right: 0;
+  }
+  .gemini {
+  overflow: hidden;
+  }
+}
